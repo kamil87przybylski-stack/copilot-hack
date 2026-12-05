@@ -1,0 +1,12 @@
+services:
+  client:
+    image: client
+    build:
+      context: possible-solution/client
+      dockerfile: ./Dockerfile
+    environment:
+      NODE_ENV: development
+    ports:
+      - 3000:3000
+      - 9229:9229
+    command: ["node", "--inspect=0.0.0.0:9229", "./node_modules/vite/bin/vite.js", "dev", "--host", "0.0.0.0", "--port", "3000"]

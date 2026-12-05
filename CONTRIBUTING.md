@@ -25,5 +25,8 @@ Here are a few things you can do that will increase the likelihood of your pull 
 ## Resources
 
 - [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/)
-- [Using Pull Requests](https://help.github.com/articles/about-pull-requests/)
+- [Using Pull Requests][pullRequestDefinition]
 - [GitHub Help](https://help.github.com)
+
+
+[pullRequestDefinition]: https://help.github.com/articles/about-pull-requests/
